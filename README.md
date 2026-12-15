@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nwfilho/skw-studio-downloads/releases/latest/download/SKW-Studio-Setup.exe"><b>⬇️ Baixar para Windows</b></a>
+  <b>Em validação com os primeiros consultores. O download abre em breve.</b>
 </p>
 
 ---
@@ -31,17 +31,6 @@
   aparecem na lista de clientes nem saem nas exportações.
 - **Do seu jeito.** Tema claro ou escuro, e o menu lateral pode ficar completo, só com
   ícones ou escondido.
-
-## Como instalar
-
-1. Clique em **[Baixar para Windows](https://github.com/nwfilho/skw-studio-downloads/releases/latest/download/SKW-Studio-Setup.exe)**.
-2. Abra o arquivo `SKW-Studio-Setup.exe`.
-3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações**
-   e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem
-   assinatura digital paga.
-4. Pronto: o SKW Studio abre e faz três perguntas rápidas para se apresentar.
-
-Todas as versões ficam em [Releases](https://github.com/nwfilho/skw-studio-downloads/releases).
 
 ## Inspiração e créditos 💚
 
