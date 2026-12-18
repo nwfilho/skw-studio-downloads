@@ -9,7 +9,11 @@
 </p>
 
 <p align="center">
-  <b>Em validação com os primeiros consultores. O download abre em breve.</b>
+  <a href="https://github.com/nwfilho/skw-studio-downloads/releases/latest/download/SKW-Studio-Setup.exe"><b>⬇️ Baixar para Windows</b></a>
+</p>
+
+<p align="center">
+  <sub>Versão em validação com os primeiros consultores. Ele se atualiza sozinho.</sub>
 </p>
 
 ---
@@ -20,7 +24,7 @@
   clique. Produção aparece em verde e teste em azul, para você nunca confundir uma com a outra.
 - **Inspetor de campos.** Descubra a tabela e o campo de qualquer tela do Sankhya Om com o
   clique direito. No modo Raio-x, os nomes aparecem em todos os campos da tela de uma vez.
-- **Aponta OS.** Um cronômetro com pausa, cliente, tipo de atendimento e o texto do que foi
+- **Anotar OS.** Um cronômetro com pausa, cliente, tipo de atendimento e o texto do que foi
   feito, que salva sozinho enquanto você escreve. No fim, é só copiar e lançar.
 - **Resumo do dia.** Agenda, lembretes e OS pendentes logo que você abre o app.
 - **Central de Ajuda e chamados.** A Central de Ajuda fica numa guia, e há um atalho para
@@ -31,6 +35,15 @@
   aparecem na lista de clientes nem saem nas exportações.
 - **Do seu jeito.** Tema claro ou escuro, e o menu lateral pode ficar completo, só com
   ícones ou escondido.
+
+## Como instalar
+
+1. Clique em **[Baixar para Windows](https://github.com/nwfilho/skw-studio-downloads/releases/latest/download/SKW-Studio-Setup.exe)**.
+2. Abra o arquivo `SKW-Studio-Setup.exe`.
+3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações**
+   e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem
+   assinatura digital paga.
+4. Pronto: o SKW Studio abre. As próximas versões chegam sozinhas, sem baixar de novo.
 
 ## Inspiração e créditos 💚
 
