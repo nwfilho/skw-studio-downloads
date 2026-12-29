@@ -35,8 +35,8 @@
   digitado por você.
 - **Comunicação ao lado.** WhatsApp, e-mail, chat, agenda e reuniões sem sair do app, com o
   número de mensagens não lidas.
-- **Modo escuro no Sankhya.** O botão da lua escurece também as telas do Sankhya, e a
-  impressão continua clara.
+- **Modo escuro no Sankhya e no Google.** O botão da lua escurece também as telas do Sankhya,
+  o e-mail, o chat e a agenda do Google. A impressão continua clara.
 - **Senhas protegidas.** As senhas são guardadas cifradas, com a proteção do próprio Windows.
   Elas não aparecem na lista de clientes nem saem nas exportações.
 - **Do seu jeito.** Tema claro ou escuro, e o menu lateral pode ficar completo, só com
