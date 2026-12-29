@@ -72,7 +72,7 @@ chegarem. Para sair de vez, clique com o botão direito no ícone dele e em **Sa
 O que você cadastra fica no seu computador. O SKW Studio não tem servidor próprio e não envia
 os seus cadastros nem as suas senhas para a NWTECH.
 
-## Inspiração e créditos 💚
+## Inspiração e créditos
 
 O SKW Studio começou como uma ideia própria: reunir num só lugar o dia a dia de quem atende
 clientes Sankhya. No caminho, conhecemos trabalhos da comunidade que somaram muito, e deixamos
